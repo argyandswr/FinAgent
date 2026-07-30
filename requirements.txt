@@ -1,0 +1,6 @@
+streamlit
+crewai
+langchain-community
+pypdf
+python-dotenv
+litellm

@@ -1,0 +1,19 @@
+[project]
+name = "finagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.1.1",
+    "crewai>=1.15.8",
+    "feedparser>=6.0.13",
+    "fpdf2>=2.8.7",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.3.2",
+    "langchain-groq>=1.1.3",
+    "litellm>=1.94.0",
+    "pypdf>=6.14.2",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.60.0",
+]
